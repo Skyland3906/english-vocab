@@ -7,6 +7,7 @@
 | 单词 | 词性 | 核心含义 | 词根 / 词源线索 | 标签 | 记录日期 | 详细笔记 |
 | --- | --- | --- | --- | --- | --- | --- |
 | **reactionary** | `adj.` / `n.` | 反动的；反动派、反动分子 | `re-` (向后) + `act` (行动) + `-ary`；源自法国大革命法语 *réactionnaire* | `#politics` `#etymology` | 2026-12-16 | [reactionary.md](words/reactionary.md) |
+| **bondage** | `n.` | 奴役、奴隶状态；束缚 | `bond` (古诺斯语 *bóndi* 农奴，与 `husband` 同源) + `-age`；后与 `bind/bond` 语义合流 | `#etymology` `#history` | 2026-12-16 | [bondage.md](words/bondage.md) |
 
 ---
 
