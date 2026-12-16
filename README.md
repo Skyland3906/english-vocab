@@ -8,6 +8,8 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | **reactionary** | `adj.` / `n.` | 反动的；反动派、反动分子 | `re-` (向后) + `act` (行动) + `-ary`；源自法国大革命法语 *réactionnaire* | `#politics` `#etymology` | 2026-12-16 | [reactionary.md](words/reactionary.md) |
 | **bondage** | `n.` | 奴役、奴隶状态；束缚 | `bond` (古诺斯语 *bóndi* 农奴，与 `husband` 同源) + `-age`；后与 `bind/bond` 语义合流 | `#etymology` `#history` | 2026-12-16 | [bondage.md](words/bondage.md) |
+| **reversal** | `n.` | 逆转、彻底翻转；推翻（原判） | `re-` (向后) + `vers` (转) + `-al`；最早为法律术语“推翻原判” | `#etymology` `#law` | 2026-12-16 | [reversal.md](words/reversal.md) |
+| **surplus** | `n.` / `adj.` | 盈余、顺差；过剩的、多余的 | `sur-` (超过) + `plus` (更多)；源自古法语 *surplus* / 拉丁语 *superplus* | `#etymology` `#economics` | 2026-12-16 | [surplus.md](words/surplus.md) |
 
 ---
 
