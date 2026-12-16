@@ -1,2 +1,27 @@
-# english-vocab
-Personal English vocabulary learning notes with etymology, roots, and nuances.
+# English Vocabulary Notes
+
+个人英语单词学习记录，重点整理**词根词源、历史背景、近义词辨析与地道例句**。
+
+## 单词总索引 (Word Index)
+
+| 单词 | 词性 | 核心含义 | 词根 / 词源线索 | 标签 | 记录日期 | 详细笔记 |
+| --- | --- | --- | --- | --- | --- | --- |
+| **reactionary** | `adj.` / `n.` | 反动的；反动派、反动分子 | `re-` (向后) + `act` (行动) + `-ary`；源自法国大革命法语 *réactionnaire* | `#politics` `#etymology` | 2026-12-16 | [reactionary.md](words/reactionary.md) |
+
+---
+
+## 目录结构
+
+```text
+.
+├── README.md                  # 总索引表与使用说明
+├── templates/
+│   └── word-template.md       # 新词笔记模板
+└── words/
+    └── reactionary.md         # 单个词条/主题详细笔记
+```
+
+## 记录规范
+
+1. 在 `words/` 目录下以 `<word>.md`（小写，短语用连字符 `-` 连接）新建笔记，可参考 [模板](templates/word-template.md)。
+2. 在本页的「单词总索引」表格中追加一行并链接到对应笔记。
