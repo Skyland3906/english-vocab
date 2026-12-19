@@ -11,6 +11,7 @@
 | **reversal** | `n.` | 逆转、彻底翻转；推翻（原判） | `re-` (向后) + `vers` (转) + `-al`；最早为法律术语“推翻原判” | `#etymology` `#law` | 2026-12-16 | [reversal.md](words/reversal.md) |
 | **surplus** | `n.` / `adj.` | 盈余、顺差；过剩的、多余的 | `sur-` (超过) + `plus` (更多)；源自古法语 *surplus* / 拉丁语 *superplus* | `#etymology` `#economics` | 2026-12-16 | [surplus.md](words/surplus.md) |
 | **fabulous** | `adj.` | 极好的、绝妙的；惊人的；神话传说的 | `fabul-` (拉丁语 *fābula* 寓言 `fable`，源自 *fārī* 说) + `-ous` | `#etymology` `#mythology` `#colloquial` | 2026-12-19 | [fabulous.md](words/fabulous.md) |
+| **commentary** | `n.` | 实况解说；社会/政治时评；经典评注；（讽刺性）写照 | `com-` (加强) + `ment-` (`*men-` 思考，与 `mind/mental` 同源) + `-ary`；拉丁语 *commentārium* 备忘札记 | `#etymology` `#media` `#academic` | 2026-12-19 | [commentary.md](words/commentary.md) |
 
 ---
 
