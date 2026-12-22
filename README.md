@@ -13,6 +13,8 @@
 | **fabulous** | `adj.` | 极好的、绝妙的；惊人的；神话传说的 | `fabul-` (拉丁语 *fābula* 寓言 `fable`，源自 *fārī* 说) + `-ous` | `#etymology` `#mythology` `#colloquial` | 2026-12-19 | [fabulous.md](words/fabulous.md) |
 | **commentary** | `n.` | 实况解说；社会/政治时评；经典评注；（讽刺性）写照 | `com-` (加强) + `ment-` (`*men-` 思考，与 `mind/mental` 同源) + `-ary`；拉丁语 *commentārium* 备忘札记 | `#etymology` `#media` `#academic` | 2026-12-19 | [commentary.md](words/commentary.md) |
 | **residential** | `adj.` | 住宅的、住宅区的；供居住的；寄宿制的 | `re-` (留在原地) + `sid-` (`sedēre` 坐，与 `sit`/`president`/`residue` 同源) + `-ent` + `-ial` | `#etymology` `#urban` `#daily` | 2026-12-22 | [residential.md](words/residential.md) |
+| **livelihood** | `n.` | 生计、谋生手段、赖以为生的根基（饭碗） | 古英语 *līflād* (`līf` 生命 + `lād` 道路/引导)；后经民间词源同化为 `-hood` | `#etymology` `#economics` `#nuance` | 2026-12-22 | [livelihood.md](words/livelihood.md) |
+| **living** | `n.` / `adj.` | 生计、谋生；生活方式、生活状况；在世的人 | `live` (古英语 *libban* 活着) + `-ing`；生计义多用于 `a living` 固定短语 | `#etymology` `#daily` `#nuance` | 2026-12-22 | [living.md](words/living.md) |
 
 ---
 
