@@ -21,6 +21,8 @@
 | **very** | `adv.` / `adj.` | 很、非常；正是、恰恰是 | 拉丁语 *vērus* (真实的) → 古法语 *verai* (现代法语 *vrai*)；由“真正地”虚化为“非常” | `#etymology` `#confusable` `#pronunciation` | 2026-12-23 | [very.md](words/very.md) |
 | **variant** | `n.` / `adj.` | 变体、变异株；有变异的、不同的 | `vari-` (`variāre` 改变) + `-ant` (现在分词后缀)；强调相对原版偏离出的分支 | `#etymology` `#confusable` `#biology` `#linguistics` | 2026-12-23 | [variant.md](words/variant.md) |
 | **various** | `adj.` | 各种各样的、若干不同的 | `vari-` (拉丁语 *varius* 多样/斑驳) + `-ous`；强调集合里的多个不同种类 | `#etymology` `#confusable` `#daily` | 2026-12-23 | [various.md](words/various.md) |
+| **style** | `n.` / `v.` | 风格、样式、格调；表达方式；时尚 | 拉丁语 *stilus* (尖桩/刻字铁笔，源自 `*(s)teyg-` 尖)；拼写 `y` 受希腊语 *stylos* 影响 | `#etymology` `#confusable` `#design` | 2026-12-23 | [style.md](words/style.md) |
+| **mode** | `n.` | 模式、方式、运行状态；调式；语气 | 拉丁语 *modus* (尺度/衡量，源自 `*med-`)；与语法 *mood* 同源，与情绪 *mood* 无关 | `#etymology` `#confusable` `#tech` | 2026-12-23 | [mode.md](words/mode.md) |
 
 ---
 
