@@ -17,6 +17,8 @@
 | **living** | `n.` / `adj.` | 生计、谋生；生活方式、生活状况；在世的人 | `live` (古英语 *libban* 活着) + `-ing`；生计义多用于 `a living` 固定短语 | `#etymology` `#daily` `#nuance` | 2026-12-22 | [living.md](words/living.md) |
 | **adapt** | `v.` | 适应、调整；改编 | `ad-` (朝向) + `apt` (拉丁语 *aptus* 合适/贴合，与 `adept` 同源) | `#etymology` `#confusable` `#biology` | 2026-12-23 | [adapt.md](words/adapt.md) |
 | **adopt** | `v.` | 收养、领养；采纳、采用 | `ad-` (纳入) + `opt` (拉丁语 *optāre* 选择，与 `option` 同源)；名词 `adoption` 先于动词 | `#etymology` `#confusable` `#law` | 2026-12-23 | [adopt.md](words/adopt.md) |
+| **vary** | `v.` | 变化、不同；改变、使多样化 | 拉丁语 *varius* (多样的、斑驳的) → *variāre* → 古法语 *varier*；英音 `/ˈveə.ri/`，美音多与 `very` 同音 | `#etymology` `#confusable` `#pronunciation` | 2026-12-23 | [vary.md](words/vary.md) |
+| **very** | `adv.` / `adj.` | 很、非常；正是、恰恰是 | 拉丁语 *vērus* (真实的) → 古法语 *verai* (现代法语 *vrai*)；由“真正地”虚化为“非常” | `#etymology` `#confusable` `#pronunciation` | 2026-12-23 | [very.md](words/very.md) |
 
 ---
 
