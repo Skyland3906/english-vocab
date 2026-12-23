@@ -19,6 +19,8 @@
 | **adopt** | `v.` | 收养、领养；采纳、采用 | `ad-` (纳入) + `opt` (拉丁语 *optāre* 选择，与 `option` 同源)；名词 `adoption` 先于动词 | `#etymology` `#confusable` `#law` | 2026-12-23 | [adopt.md](words/adopt.md) |
 | **vary** | `v.` | 变化、不同；改变、使多样化 | 拉丁语 *varius* (多样的、斑驳的) → *variāre* → 古法语 *varier*；英音 `/ˈveə.ri/`，美音多与 `very` 同音 | `#etymology` `#confusable` `#pronunciation` | 2026-12-23 | [vary.md](words/vary.md) |
 | **very** | `adv.` / `adj.` | 很、非常；正是、恰恰是 | 拉丁语 *vērus* (真实的) → 古法语 *verai* (现代法语 *vrai*)；由“真正地”虚化为“非常” | `#etymology` `#confusable` `#pronunciation` | 2026-12-23 | [very.md](words/very.md) |
+| **variant** | `n.` / `adj.` | 变体、变异株；有变异的、不同的 | `vari-` (`variāre` 改变) + `-ant` (现在分词后缀)；强调相对原版偏离出的分支 | `#etymology` `#confusable` `#biology` `#linguistics` | 2026-12-23 | [variant.md](words/variant.md) |
+| **various** | `adj.` | 各种各样的、若干不同的 | `vari-` (拉丁语 *varius* 多样/斑驳) + `-ous`；强调集合里的多个不同种类 | `#etymology` `#confusable` `#daily` | 2026-12-23 | [various.md](words/various.md) |
 
 ---
 
