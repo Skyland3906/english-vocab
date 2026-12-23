@@ -15,6 +15,8 @@
 | **residential** | `adj.` | 住宅的、住宅区的；供居住的；寄宿制的 | `re-` (留在原地) + `sid-` (`sedēre` 坐，与 `sit`/`president`/`residue` 同源) + `-ent` + `-ial` | `#etymology` `#urban` `#daily` | 2026-12-22 | [residential.md](words/residential.md) |
 | **livelihood** | `n.` | 生计、谋生手段、赖以为生的根基（饭碗） | 古英语 *līflād* (`līf` 生命 + `lād` 道路/引导)；后经民间词源同化为 `-hood` | `#etymology` `#economics` `#nuance` | 2026-12-22 | [livelihood.md](words/livelihood.md) |
 | **living** | `n.` / `adj.` | 生计、谋生；生活方式、生活状况；在世的人 | `live` (古英语 *libban* 活着) + `-ing`；生计义多用于 `a living` 固定短语 | `#etymology` `#daily` `#nuance` | 2026-12-22 | [living.md](words/living.md) |
+| **adapt** | `v.` | 适应、调整；改编 | `ad-` (朝向) + `apt` (拉丁语 *aptus* 合适/贴合，与 `adept` 同源) | `#etymology` `#confusable` `#biology` | 2026-12-23 | [adapt.md](words/adapt.md) |
+| **adopt** | `v.` | 收养、领养；采纳、采用 | `ad-` (纳入) + `opt` (拉丁语 *optāre* 选择，与 `option` 同源)；名词 `adoption` 先于动词 | `#etymology` `#confusable` `#law` | 2026-12-23 | [adopt.md](words/adopt.md) |
 
 ---
 
